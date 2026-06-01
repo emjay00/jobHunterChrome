@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "OffGridApply",
+  "version": "2.0",
+  "description": "Autofills job applications and generates ATS-tailored resumes and cover letters using a local Ollama model. Your data never leaves your machine.",
+  "permissions": ["activeTab", "scripting", "downloads"],
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "web_accessible_resources": [
+    {
+      "resources": ["docx.iife.js"],
+      "matches": ["<all_urls>"]
+    }
+  ]
+}
